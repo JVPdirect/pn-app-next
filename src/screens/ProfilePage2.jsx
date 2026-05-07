@@ -4,9 +4,9 @@ export default function ProfileAboutScreen() {
   const displayName = "Jesse von Pearl";
 
   const bio =
-    "Auto Enthusiest and musician I enjoy hanging out with my cool cat. Check out my Recs to see my car business and to stream my music as well as see some more video of live performances";
+    "*Sample Profile Template*\n\nAuto Enthusiest and musician I enjoy hanging out with my cool cat. Check out my Recs to see my car business and to stream my music as well as see some more video of live performances";
 
-  const statsLeft = ["Male", "47", "White", "Single", "Los Angeles, CA"];
+  const statsLeft = ["Male", "27", "White", "Single", "Los Angeles, CA"];
   const interestsLeft = ["Art", "Music", "Cats", "Motorcycles", "Choppers"];
   const interestsRight = [
     "Hot Rods",
@@ -30,8 +30,10 @@ export default function ProfileAboutScreen() {
           font-family: Arial, Helvetica, sans-serif;
           overflow-x:hidden;
           position: relative;
+          white-space: pre-line;
         }
         .pnAbout *{ box-sizing:border-box; }
+
 
         /* ===== Top nav (fixed) ===== */
         .topbar{
@@ -272,46 +274,11 @@ export default function ProfileAboutScreen() {
             z-index: 10; /* under panel */
           }
 
-          .mPanel{
-            margin: 8px 10px 0;
-            background: linear-gradient(#78c6d4, #2f7f8e);
-            border: 2px solid rgba(0,0,0,0.55);
-            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.18);
-            padding: 18px 16px 18px;
-            position: relative;
-            z-index: 30; /* above name */
-            min-height: 520px;
-          }
-
-          .mBio{
-            font-size: 38px;
-            line-height: 1.12;
-            color:#0b0b0b;
-            margin: 0 0 26px 0;
-          }
-
-          .mSectionTitle{
-            font-size: 42px;
-            margin: 0 0 10px 0;
-            color:#fff;
-            text-shadow: var(--stroke);
-            font-weight: 800;
-          }
-
-          .mStats{
-            font-size: 36px;
-            line-height: 1.15;
-            color:#0b0b0b;
-            margin: 0 0 30px 0;
-          }
-
-          .mInterests{
-            font-size: 36px;
-            line-height: 1.15;
-            color:#0b0b0b;
-            margin: 0;
-          }
-        }
+          .mAboutPath{
+          width: 100%;
+          dsplay: block;
+          border: 0;
+          } 
 
         .mobile{ display:none; }
       `}</style>
@@ -359,25 +326,12 @@ export default function ProfileAboutScreen() {
 
         {/* MOBILE */}
         <section className="mobile" aria-label="Profile about mobile">
-
-          <section className="mPanel" aria-label="About panel mobile">
-            <p className="mBio">{bio}</p>
-
-            <h2 className="mSectionTitle">Stats</h2>
-            <p className="mStats">Male, 47, White, Single<br />Los Angeles, CA</p>
-
-            <h2 className="mSectionTitle">Interests</h2>
-            <p className="mInterests">
-              Art, Music, Cats, Motorcycles
-              <br />
-              Choppers, Hot Rods, Guitar
-              <br />
-              Diecast Cars, Angelest Crest
-              <br />
-              Architecture
-            </p>
-          </section>
-
+          <img
+          src="/m-elements/about-box.png"
+          className="mAboutPath"
+          alt="Sample Profile About"
+          />
+        
         </section>
       </main>
     </div>
